@@ -2,5 +2,5 @@ Welcome to the sonification wiki!
 
 Unity 3D
 
-[The state of the Unity 3D at the end of the Hackathon](my-movie-25_2C4WGl0Q.mp4)
-
+The state of the Unity 3D at the end of the Hackathon
+my-movie-25_2C4WGl0Q.mp4
