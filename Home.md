@@ -3,8 +3,8 @@ NASA SpaceApps 2023
 
 There are pages covering:
 
-The Unity 3D element
+* The Unity 3D element
 
-The Scratch project element
+* The Scratch project element
 
-The Python Pipeline element
+* The Python Pipeline element
