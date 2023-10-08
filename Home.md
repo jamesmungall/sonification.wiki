@@ -6,6 +6,7 @@ There are pages covering:
 * The Unity 3D element
 
 * The Scratch project element
+https://github.com/jamesmungall/sonification/wiki/Scratch-Code-Element
 
 * The Python Pipeline element
 https://github.com/jamesmungall/sonification/wiki/Python-Pipeline-Elements
