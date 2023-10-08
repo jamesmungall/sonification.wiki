@@ -8,3 +8,4 @@ There are pages covering:
 * The Scratch project element
 
 * The Python Pipeline element
+https://github.com/jamesmungall/sonification/wiki/Python-Pipeline-Elements
